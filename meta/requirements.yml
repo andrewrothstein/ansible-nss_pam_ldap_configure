@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v1.0.11
 - name: andrewrothstein.nss_pam_ldap
-  version: v1.0.9
+  src: https://github.com/andrewrothstein/ansible-nss_pam_ldap.git
+  scm: git
+  version: e86203fd8dc70eb2fbe61fd2bbe3fa54e8ed1c1f
